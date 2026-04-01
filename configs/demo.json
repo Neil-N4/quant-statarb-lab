@@ -1,0 +1,15 @@
+{
+  "seed": 7,
+  "n_assets": 8,
+  "n_steps": 756,
+  "training_window": 252,
+  "test_window": 63,
+  "entry_z": 1.5,
+  "exit_z": 0.35,
+  "stop_z": 3.0,
+  "transaction_cost_bps": 7.5,
+  "top_k_pairs": 5,
+  "min_correlation": 0.65,
+  "max_half_life": 40.0
+}
+

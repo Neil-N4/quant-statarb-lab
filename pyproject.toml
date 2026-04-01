@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "quant-statarb-lab"
+version = "0.1.0"
+description = "Resume-grade statistical arbitrage research project."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.26",
+  "pandas>=2.2",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0",
+]
+
+[project.scripts]
+quant-statarb = "quant_statarb_lab.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["quant_statarb_lab*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
